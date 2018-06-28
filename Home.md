@@ -1,1 +1,1 @@
-Welcome to the SSD_Tracker wiki!\
+Welcome to the SSD_Tracker wiki!
