@@ -1,0 +1,66 @@
+This document contains various tests that are conducted on the SSD_Tracker project to evaluate the performance and accuracy of the SSD_Tracker. The document contain many technical terms used in the SSD_tracking project. Please refer to the implementation document for more details.
+
+Test Environment:
+
+I have two test environments that I am using to conduct tests. Most test will are conducted on the virtual machine because it is faster.
+
+1. Local Machine
+    1. Operating System: Ubuntu 16.04.4 LTS
+    2. OpenCV version: 3.3.1
+    3. GPU: GeForce GTX 645/PCIe/SSE2
+    4. CPU: Intel® Core™ i7-4770 CPU @ 3.40GHz × 8 
+    5. CUDA version: 8.0 
+    6. cuDNN version: 6.0 
+
+2. Virtual Machine
+    1. Operating System: Ubuntu 16.04.4 LTS 
+    2. OpenCV version: 3.3.1
+    3. GPU: NVIDIA M60 TESLA
+    4. CPU: Intel(R) Xeon(R) CPU E5-2690 v3 @ 2.60GHz 
+    5. CUDA version: 8.0 
+    6. cuDNN version: 6.0 
+Test Plan:
+The tests have input parameters and output. Testing with all the parameters can be confusing so  only a selected number of parameters are varied to see the output results in each test. The test output contains performance speed in frames per second and accuracy. There is also comments and observation for each test. Based on the results of the test, the SSD_tracker may need improvements and parameter adjust. In some cases, I might have to implement a new feature to conduct the next test.
+
+All test input and output files can be found on my OneDrive.
+
+Test Source:
+As I am changing the code for almost every test, it is important to keep track of the project state during testing. I used the release feature on the github to save my code during each test. For example code for Test #1 can be found under release and test1. This way I can go back to my previous test environment and conduct more tests with different input variables if needed.
+
+Test #1:
+Description: 
+The main focus of this test is to see if the SSD_Tracking components are working together.
+
+Input parameters:
+Model: 07+12: SSD300
+Video file: Test1/input.mp4
+Video frame rate: 30 fps
+Video Length: 41 seconds
+Video Resolution: 1280 x 720
+Video Description: Pedestrian walking, cars and bicycles.  
+Settings:
+
+Filter algorithm: Kalman
+Tracking algorithm: KCF
+Approximation algorithm: Hungarian
+Kalman filter: 0.3
+Acceleration noise magnitude for Kalman filter: 0.1
+Distance threshold between region and object on two frames: 100 frames
+Maximum allowed skipped frames: 30 frames
+Maximum trace length: 150 frames  
+Counting: 1
+opencl : 0
+Direction: 0
+
+Execution Command:
+./SSD ../data/cut.mp4 -co=1 -d=0 -ef=100000
+
+
+
+
+
+ 
+ 
+
+
+
