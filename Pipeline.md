@@ -1,6 +1,6 @@
 <span class="c32">SSD Tracker Pipeline</span> \
 
-View this document with images in PDF [here](https://drive.google.com/open?id=1-g0aO1VBpcY-WMtEbet16w_cQNtlfSt-)
+To view this document in PDF and image, click [here](https://drive.google.com/open?id=1-g0aO1VBpcY-WMtEbet16w_cQNtlfSt-)
 <span class="c0"></span>
 
 <span class="c0"></span>
